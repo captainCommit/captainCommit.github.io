@@ -18,6 +18,11 @@ var MAX_CONTACTS_PER_HOUR = 20;
 var PRESENCE_WINDOW_MS = 8000;
 var MAX_VISITORS = 40;
 
+// Run this once from the editor to grant the "send email as you" permission.
+function authorizeMail() {
+  Logger.log("Emails left today: " + MailApp.getRemainingDailyQuota());
+}
+
 function doGet() {
   return json({ ok: true, service: "captaincommit backend" });
 }

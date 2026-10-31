@@ -12,7 +12,7 @@
   //  - a WebSocket relay (wss://...) that rebroadcasts each JSON message, or
   //  - the Google Apps Script web app in /gas/Code.gs (https://script.google.com/...),
   //    which is polled every few seconds, so peers appear a few seconds late.
-  var PRESENCE_URL = "";
+  var PRESENCE_URL = "https://script.google.com/macros/s/AKfycbxNuD9w-t3kSFzW9Wq40HRoM7_rvnPlQ3endW52OP7CDFkgheGkGXhpH69F1WqtszEZ/exec";
 
   var NS = "http://www.w3.org/2000/svg";
   var W = 1600, H = 1100;

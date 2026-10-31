@@ -4,7 +4,7 @@
 // (or any URL that accepts a JSON POST of { t, name, email, subject, message }
 // and answers { ok: true }). While it is empty, submitting opens the visitor's
 // mail client instead.
-var CONTACT_ENDPOINT = "";
+var CONTACT_ENDPOINT = "https://script.google.com/macros/s/AKfycbxNuD9w-t3kSFzW9Wq40HRoM7_rvnPlQ3endW52OP7CDFkgheGkGXhpH69F1WqtszEZ/exec";
 var CONTACT_EMAIL = "suparno.karmakar.1729@gmail.com";
 
 (function () {
