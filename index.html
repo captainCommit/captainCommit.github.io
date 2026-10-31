@@ -1,24 +1,290 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <title>Suparno's Portfolio</title>
-  <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel='stylesheet' href='assets/font-awesome-4.7.0/css/font-awesome.min.css'>
-  <link rel="stylesheet" href="assets/css/demo.css">
-  <link rel="stylesheet" href="assets/css/stylev2.css">
-  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-<link rel="stylesheet" href="styles.86df869f3b228c8614e2.css"></head>
+  <title>Suparno Karmakar — Lead Software Engineer</title>
+  <meta name="description" content="Suparno Karmakar is a Lead Software Engineer in Waterloo, ON building event-driven, cloud-native systems for healthcare.">
+  <meta property="og:title" content="Suparno Karmakar — Lead Software Engineer">
+  <meta property="og:description" content="Event-driven microservices, cloud-native architecture and healthcare interoperability (FHIR/HL7).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://captaincommit.github.io/">
+  <link rel="icon" href="/favicon.ico">
+  <script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
 <body>
-  <app-root></app-root>
-  <script src="assets/js/jquery-3.6.0.js"></script>
-  <script src="assets/js/bootstrap.min.js"></script>
-  <script src="assets/js/easePack.min.js"></script>
-  <script src="assets/js/raf.js"></script>
-  <script src="assets/js/tweenlite.min.js"></script>
-  <script src="assets/js/tsparticles.min.js"></script>
-  <script src="assets/js/scriptv2.js"></script>
-<script src="runtime-es2015.0811dcefd377500b5b1a.js" type="module"></script><script src="runtime-es5.0811dcefd377500b5b1a.js" nomodule defer></script><script src="polyfills-es5.1a3c78b07cd6f16c6e9a.js" nomodule defer></script><script src="polyfills-es2015.1f913f16a2d346cc8bdc.js" type="module"></script><script src="main-es2015.83d62f73a22a10c0cfc1.js" type="module"></script><script src="main-es5.83d62f73a22a10c0cfc1.js" nomodule defer></script></body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/"><span class="dot"></span><span>captain<span class="dim">Commit</span></span></a>
+      <div class="nav-actions">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/relax/" title="Not important stuff">Relax</a></li>
+        </ul>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle colour theme"><svg aria-hidden="true"><use href="/assets/img/icons.svg#sun"/></svg></button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false"><svg aria-hidden="true"><use href="/assets/img/icons.svg#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+       <div>
+        <div class="eyebrow"><span class="pulse"></span>Lead Software Engineer · Health Futures Inc.</div>
+        <h1>Hi, I'm Suparno.<br><span class="grad">I build systems that scale.</span></h1>
+        <p class="lede">I design event-driven microservices and cloud-native architectures for healthcare, modernising legacy platforms, wiring up FHIR/HL7 interoperability, and shipping secure, compliant, production-grade software.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="/contact/">Get in touch <svg aria-hidden="true"><use href="/assets/img/icons.svg#arrow"/></svg></a>
+          <a class="btn" href="/assets/docs/resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="/assets/img/icons.svg#file"/></svg>Résumé</a>
+          <a class="btn" href="https://github.com/captainCommit" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="/assets/img/icons.svg#github"/></svg>GitHub</a>
+        </div>
+        <div class="hero-meta">
+          <span><svg aria-hidden="true"><use href="/assets/img/icons.svg#pin"/></svg>Waterloo, ON, Canada</span>
+          <span><svg aria-hidden="true"><use href="/assets/img/icons.svg#code"/></svg>Shipping software since 2018</span>
+        </div>
+       </div>
+
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal-bar"><i></i><i></i><i></i><span>~/career — zsh</span></div>
+          <pre class="terminal-body"><span class="p">$</span> git log --oneline --graph
+<span class="g">*</span> <span class="h">2024</span> <span class="b">(HEAD → main)</span> Lead Software Engineer @ Health Futures
+<span class="g">|</span>      event-driven ingestion · Service Bus replay
+<span class="g">*</span> <span class="h">2022</span> Sr. Application Engineer @ Health Futures
+<span class="g">|</span>      .NET → Python/React · Azure Monitor
+<span class="g">*</span> <span class="h">2020</span> SDE II @ Applied Research Works
+<span class="g">|</span>      CCD pipelines · CDS Hooks · HL7 → FHIR
+<span class="g">*</span> <span class="h">2018</span> Full Stack Developer @ TCS
+<span class="g">*</span> <span class="h">2017</span> <span class="t">(tag: v0.1)</span> Intern @ ISRO
+<span class="p">$</span> <span class="cursor"></span></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal"><span class="num">01</span><h2>About</h2></div>
+        <div class="about-grid">
+          <div class="reveal">
+            <p>I'm a <strong>Lead Software Engineer</strong> at Health Futures Inc. in Waterloo, where I architect the systems hospitals use to send orders and data across provincial boundaries. Most of my work sits where <strong>distributed systems</strong> meet <strong>healthcare</strong>: message queues, event streams, FHIR resources, and the compliance rules (HIPAA, PHIPA) that come with them.</p>
+            <p>I like turning a stakeholder's vision into clear requirements, finding the edge cases early, and then building something the team can maintain. I also mentor junior developers, write solution docs, and when needed act as a technical project manager to get things shipped.</p>
+            <p>Before Health Futures I worked on clinical data pipelines at Applied Research Works in California, and before that on full-stack tools at Tata Consultancy Services in Kolkata.</p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><b>45%</b><span>faster incident resolution</span></div>
+            <div class="stat"><b>75%</b><span>fewer incidents in 3 months</span></div>
+            <div class="stat"><b>50%</b><span>less incorrect data ingested</span></div>
+            <div class="stat"><b>2018</b><span>shipping production code since</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal"><span class="num">02</span><h2>Experience</h2></div>
+        <ol class="timeline">
+          <li class="job current reveal">
+            <div class="job-head">
+              <h3>Lead Software Engineer <span class="org">· Health Futures Inc.</span></h3>
+              <span class="when">Apr 2024 — Present</span>
+            </div>
+            <div class="hash">HEAD → main · Waterloo, ON</div>
+            <ul>
+              <li><b>Cut incident resolution time by 45%</b> by architecting an Azure Service Bus monitoring workflow that lets customer service replay or re-publish failed exports without a developer.</li>
+              <li><b>Reduced incident rates by 75% in 3 months</b> by introducing structured engineering practices: documentation, workflows, and rigorous code review and release processes.</li>
+              <li>Championed an <b>event-driven architecture</b> for hospital order ingestion, which let the platform onboard a new province with its own distinct processes.</li>
+              <li>Mentored junior developers, wrote solution docs, broke down tickets, and worked with the Enterprise Architect on design decisions that keep us compliant with provincial regulations.</li>
+              <li>Translated stakeholder vision into clear functional and non-functional requirements, surfacing edge cases early.</li>
+            </ul>
+          </li>
+          <li class="job reveal">
+            <div class="job-head">
+              <h3>Sr. Application Engineer <span class="org">· Health Futures Inc.</span></h3>
+              <span class="when">Apr 2022 — Apr 2024</span>
+            </div>
+            <div class="hash">Waterloo, ON</div>
+            <ul>
+              <li>Migrated legacy <b>.NET applications to Python, React and Tailwind CSS</b>, speeding up development and improving UX.</li>
+              <li><b>Improved incident turnaround by 45% in 3 months</b> with Azure Monitor alarms, CPU/memory thresholds and custom business-rule alerts.</li>
+              <li>Reduced API latency through indexing, query optimisation, materialized views and caching.</li>
+              <li>Standardised development with reusable frontend and backend components and DRY project structures, which shortened delivery estimates.</li>
+            </ul>
+          </li>
+          <li class="job reveal">
+            <div class="job-head">
+              <h3>Software Development Engineer II <span class="org">· Applied Research Works</span></h3>
+              <span class="when">Aug 2020 — Apr 2022</span>
+            </div>
+            <div class="hash">Fremont, CA</div>
+            <ul>
+              <li>Modernised the CCD ingestion pipeline with Java, React and Python, and added centralised dashboards for error visibility.</li>
+              <li>Designed a CCD data-extraction service that builds datasets for <b>clinical decision support via CDS Hooks</b>.</li>
+              <li><b>Reduced incorrect data ingestion by 50%</b> by improving CCD validation.</li>
+              <li>Contributed to the <b>HL7 → FHIR</b> transition, bringing systems in line with modern healthcare standards.</li>
+            </ul>
+          </li>
+          <li class="job reveal">
+            <div class="job-head">
+              <h3>Full Stack Developer <span class="org">· Tata Consultancy Services</span></h3>
+              <span class="when">Aug 2018 — Aug 2020</span>
+            </div>
+            <div class="hash">Kolkata, IN</div>
+            <ul>
+              <li>Built web apps for tracking healthcare strategies and associate management with Vue.js, Java and MySQL.</li>
+              <li>Developed internal tools for anomaly detection, data visualisation and DevOps maturity scoring.</li>
+              <li>Delivered a data-quality monitoring application to reduce inconsistent data ingestion.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal"><span class="num">03</span><h2>Skills</h2></div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3><svg aria-hidden="true"><use href="/assets/img/icons.svg#code"/></svg>languages &amp; frameworks</h3>
+            <ul class="tags">
+              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>Kotlin</li><li>PHP</li><li>C/C++</li>
+              <li>React</li><li>Next.js</li><li>Angular</li><li>Vue.js</li><li>Node.js</li><li>Express</li>
+              <li>Flask</li><li>Django</li><li>SQLAlchemy</li><li>Spring</li><li>Tailwind CSS</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3><svg aria-hidden="true"><use href="/assets/img/icons.svg#cloud"/></svg>cloud &amp; devops</h3>
+            <ul class="tags">
+              <li>Azure Functions</li><li>Service Bus</li><li>Event Hubs</li><li>Azure Monitor</li><li>AWS</li><li>Google Cloud</li>
+              <li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>Jenkins</li><li>Azure DevOps</li><li>GitHub Actions</li>
+              <li>Firebase</li><li>Cypress</li><li>CI/CD</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3><svg aria-hidden="true"><use href="/assets/img/icons.svg#db"/></svg>data &amp; messaging</h3>
+            <ul class="tags">
+              <li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Azure Service Bus</li><li>Event Hubs</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3><svg aria-hidden="true"><use href="/assets/img/icons.svg#arch"/></svg>architecture &amp; practice</h3>
+            <ul class="tags">
+              <li>Event-driven architecture</li><li>Microservices</li><li>REST</li><li>GraphQL</li><li>Caching</li>
+              <li>Materialized views</li><li>Observability</li><li>Technical writing</li><li>Agile/Scrum</li><li>Code review &amp; releases</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3><svg aria-hidden="true"><use href="/assets/img/icons.svg#heart"/></svg>healthcare domain</h3>
+            <ul class="tags">
+              <li>FHIR</li><li>HL7 → FHIR migration</li><li>CCD</li><li>CDS Hooks</li><li>Interoperability</li>
+              <li>HIPAA</li><li>PHIPA</li><li>Provincial guidelines</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal"><span class="num">04</span><h2>Side projects</h2></div>
+        <div class="projects">
+          <article class="project featured reveal">
+            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
+            <h3><a href="https://github.com/captainCommit/task-manager" target="_blank" rel="noopener">Task Manager</a></h3>
+            <p>A full-stack task management app with real-time notifications over WebSockets. Secure authentication with JWT, refresh tokens and CSRF protection. Teams can set it up with about 15 minutes of configuration.</p>
+            <div class="stack">Vue.js · Node.js · Express · MongoDB · Passport · Socket.IO</div>
+          </article>
+          <article class="project reveal">
+            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
+            <h3><a href="https://github.com/captainCommit/custom-portfolio-website" target="_blank" rel="noopener">Portfolio Builder</a></h3>
+            <p>A configurable tool that lets anyone generate and deploy their own portfolio site to Firebase without writing code.</p>
+            <div class="stack">Firebase · HTML · CSS · JavaScript</div>
+          </article>
+          <article class="project reveal">
+            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
+            <h3><a href="https://github.com/captainCommit/Notemaker" target="_blank" rel="noopener">Notemaker</a></h3>
+            <p>A portal for teachers and students to manage course material and assignments, and for students to share notes across years.</p>
+            <div class="stack">Web · Full stack</div>
+          </article>
+          <article class="project reveal">
+            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
+            <h3><a href="https://github.com/captainCommit/Finder-io" target="_blank" rel="noopener">Finder.io</a></h3>
+            <p>A collaborative portal where people around the world share where to find the things they're interested in. Sets up as a Firebase project.</p>
+            <div class="stack">Firebase · JavaScript</div>
+          </article>
+          <article class="project reveal">
+            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
+            <h3><a href="https://github.com/captainCommit/sub-finder" target="_blank" rel="noopener">sub-finder</a></h3>
+            <p>A lightweight, install-free tool that downloads multiple subtitles at once from OpenSubtitles.</p>
+            <div class="stack">CLI · Python</div>
+          </article>
+          <article class="project reveal">
+            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
+            <h3><a href="https://github.com/captainCommit/crawler" target="_blank" rel="noopener">web-crawler</a></h3>
+            <p>A spider that systematically browses a website and indexes its pages.</p>
+            <div class="stack">Crawling · Indexing</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal"><span class="num">05</span><h2>Education &amp; early work</h2></div>
+        <div class="edu">
+          <div class="item reveal">
+            <div class="k">degree</div>
+            <h3>B.Tech, Computer Science &amp; Engineering</h3>
+            <p>University of Calcutta, Kolkata · GPA 8.79 / 10</p>
+          </div>
+          <div class="item reveal">
+            <div class="k">internship · aug — dec 2017</div>
+            <h3>Full Stack Engineer Intern, ISRO</h3>
+            <ul>
+              <li>Automated NDVI analysis of raw satellite imagery for agricultural monitoring.</li>
+              <li>Built a real-time WebSocket pipeline between web and mobile apps on the MEAN stack.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cta-band reveal" style="margin-top:56px">
+          <div>
+            <h2>Let's build something.</h2>
+            <p>Open to conversations about architecture, healthcare tech, or new roles.</p>
+          </div>
+          <a class="btn btn-primary" href="/contact/">Contact me <svg aria-hidden="true"><use href="/assets/img/icons.svg#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Suparno Karmakar · <a class="secret" href="/relax/" title="Not important stuff">relax</a></span>
+      <div class="socials">
+        <a class="icon-btn" href="https://github.com/captainCommit" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="/assets/img/icons.svg#github"/></svg></a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/suparno-karmakar/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="/assets/img/icons.svg#linkedin"/></svg></a>
+        <a class="icon-btn" href="mailto:suparno.karmakar.1729@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="/assets/img/icons.svg#mail"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js"></script>
+</body>
 </html>

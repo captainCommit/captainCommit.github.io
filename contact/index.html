@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Suparno Karmakar</title>
+  <meta name="description" content="Get in touch with Suparno Karmakar, Lead Software Engineer in Waterloo, ON.">
+  <link rel="icon" href="/favicon.ico">
+  <script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/"><span class="dot"></span><span>captain<span class="dim">Commit</span></span></a>
+      <div class="nav-actions">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#experience">Experience</a></li>
+          <li><a href="/#skills">Skills</a></li>
+          <li><a href="/#projects">Projects</a></li>
+          <li><a href="/contact/" aria-current="page">Contact</a></li>
+          <li><a href="/relax/" title="Not important stuff">Relax</a></li>
+        </ul>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle colour theme"><svg aria-hidden="true"><use href="/assets/img/icons.svg#sun"/></svg></button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false"><svg aria-hidden="true"><use href="/assets/img/icons.svg#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="page-head">
+      <div class="eyebrow"><span class="pulse"></span>Usually replies within a couple of days</div>
+      <h1>Let's talk.</h1>
+      <p>Have a role, a project, or a question about event-driven systems or healthcare interoperability? Send me a note.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="form-card" id="contact-form" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="100">
+            <div class="err">Please tell me your name.</div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="200">
+            <div class="err">Please enter a valid email address.</div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="subject">Subject <span class="opt">(optional)</span></label>
+          <input id="subject" name="subject" type="text" maxlength="150">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required minlength="10" maxlength="5000"></textarea>
+          <div class="err">Please write at least a few words.</div>
+        </div>
+        <!-- Honeypot: real visitors never see or fill this. -->
+        <div class="hp" aria-hidden="true">
+          <label for="website">Website</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="form-foot">
+          <small>Your details are only used to reply to you.</small>
+          <button class="btn btn-primary" type="submit" id="submit-btn"><svg aria-hidden="true"><use href="/assets/img/icons.svg#send"/></svg><span>Send message</span></button>
+        </div>
+        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <aside class="contact-side">
+        <a class="contact-link" href="mailto:suparno.karmakar.1729@gmail.com">
+          <svg aria-hidden="true"><use href="/assets/img/icons.svg#mail"/></svg>
+          <span><span class="t">Email</span><span class="v">suparno.karmakar.1729@gmail.com</span></span>
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/suparno-karmakar/" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="/assets/img/icons.svg#linkedin"/></svg>
+          <span><span class="t">LinkedIn</span><span class="v">in/suparno-karmakar</span></span>
+        </a>
+        <a class="contact-link" href="https://github.com/captainCommit" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="/assets/img/icons.svg#github"/></svg>
+          <span><span class="t">GitHub</span><span class="v">captainCommit</span></span>
+        </a>
+        <div class="contact-link" style="cursor:default">
+          <svg aria-hidden="true"><use href="/assets/img/icons.svg#pin"/></svg>
+          <span><span class="t">Based in</span><span class="v">Waterloo, Ontario, Canada</span></span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Suparno Karmakar · <a class="secret" href="/relax/" title="Not important stuff">relax</a></span>
+      <div class="socials">
+        <a class="icon-btn" href="https://github.com/captainCommit" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="/assets/img/icons.svg#github"/></svg></a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/suparno-karmakar/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="/assets/img/icons.svg#linkedin"/></svg></a>
+        <a class="icon-btn" href="mailto:suparno.karmakar.1729@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="/assets/img/icons.svg#mail"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js"></script>
+  <script src="/assets/js/contact.js"></script>
+</body>
+</html>

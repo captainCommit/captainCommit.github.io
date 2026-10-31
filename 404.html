@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Not found — Suparno Karmakar</title>
+  <link rel="icon" href="/favicon.ico">
+  <script>
+    // Old Angular routes → new locations.
+    (function () {
+      var map = { "/about": "/#about", "/works": "/#projects", "/contact": "/contact/", "/relax": "/relax/", "/relax/kaleidoscope": "/relax/kaleidoscope/", "/home": "/" };
+      var p = location.pathname.replace(/\/+$/, "").toLowerCase();
+      if (map[p]) location.replace(map[p]);
+    })();
+  </script>
+  <script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <main class="container page-head" style="min-height:70vh">
+    <div class="eyebrow">fatal: pathspec did not match any files</div>
+    <h1>404</h1>
+    <p>That page doesn't exist. It may have moved when the site was rebuilt.</p>
+    <p style="margin-top:28px"><a class="btn btn-primary" href="/">Back home</a></p>
+  </main>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>

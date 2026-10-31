@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Engineer's Map</title>
+  <meta name="description" content="A blank piece of parchment. Nothing to see here.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IM+Fell+English:ital@0;1&display=swap">
+  <link rel="stylesheet" href="/assets/css/map.css">
+</head>
+<body>
+  <header class="map-bar">
+    <a class="bar-btn" href="/"><svg aria-hidden="true"><use href="/assets/img/icons.svg#back"/></svg>Back to the site</a>
+    <button class="bar-btn" id="close-map" type="button" hidden>Mischief managed</button>
+  </header>
+
+  <!-- A blank piece of parchment until you say the words. -->
+  <section class="gate" id="gate">
+    <div class="gate-inner">
+      <div class="gate-paper parchment">
+        <p class="gate-note">This appears to be an ordinary, blank piece of parchment.</p>
+        <form id="oath-form" autocomplete="off">
+          <label class="sr-only" for="oath">Say the words</label>
+          <input id="oath" name="oath" type="text" spellcheck="false" placeholder="Say the words…">
+          <button class="wand" type="submit">Tap with wand</button>
+        </form>
+        <div class="gate-reply" id="gate-reply" aria-live="polite"></div>
+      </div>
+      <p class="gate-foot">Hint: you solemnly swear you're up to something. · <button type="button" id="muggle">Muggle? Just open it</button></p>
+    </div>
+  </section>
+
+  <main class="stage" id="stage" hidden>
+    <div class="sheet" id="sheet">
+      <div class="paper parchment"></div>
+      <svg id="map" viewBox="0 0 1600 1100" role="img" aria-labelledby="map-title">
+        <title id="map-title">The Engineer's Map: Suparno's career drawn as a castle, with footprints wandering the corridors</title>
+      </svg>
+      <div class="flap l parchment"></div>
+      <div class="flap r parchment"></div>
+      <div class="ink-card parchment" id="card" hidden></div>
+    </div>
+  </main>
+
+  <div class="map-note" id="map-note" hidden></div>
+
+  <script src="/assets/js/map.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaleidoscope — Suparno Karmakar</title>
+  <meta name="description" content="A fractal-tree kaleidoscope. Not important stuff.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    html, body { height: 100%; overflow: hidden; background: #000; }
+    #trippy-canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; display: block; background: #000; touch-action: none; }
+
+    .overlay { position: fixed; z-index: 2; transition: opacity .4s; }
+    .idle .overlay { opacity: 0; pointer-events: none; }
+
+    .back { top: 16px; left: 16px; }
+    .hud {
+      right: 16px; bottom: 16px; left: auto;
+      width: min(300px, calc(100vw - 32px));
+      background: rgba(12, 14, 20, .72); border: 1px solid rgba(255,255,255,.1); border-radius: 14px;
+      padding: 14px 16px; color: #e7e9ee; font-size: 13px;
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    }
+    .hud-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .hud-title { font-family: var(--mono); color: #9aa3b2; }
+    .hud-btns { display: flex; gap: 6px; }
+    .hud .icon-btn { width: 34px; height: 34px; background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12); color: #e7e9ee; }
+    .hud .icon-btn svg { width: 16px; height: 16px; }
+    .hud-body { margin-top: 12px; display: grid; gap: 10px; }
+    .hud.collapsed .hud-body { display: none; }
+    .hud label { display: grid; grid-template-columns: 76px 1fr 30px; align-items: center; gap: 10px; color: #9aa3b2; }
+    .hud output { font-family: var(--mono); color: #e7e9ee; text-align: right; }
+    .hud input[type=range] { width: 100%; accent-color: #5eead4; }
+    .hud .hint { color: #6b7385; font-size: 12px; margin-top: 2px; }
+    .back .btn { background: rgba(12, 14, 20, .72); border-color: rgba(255,255,255,.12); color: #e7e9ee; backdrop-filter: blur(10px); }
+  </style>
+</head>
+<body>
+  <canvas id="trippy-canvas" aria-label="Animated fractal kaleidoscope"></canvas>
+
+  <div class="overlay back"><a class="btn" href="/relax/"><svg aria-hidden="true"><use href="/assets/img/icons.svg#back"/></svg>Back to the map</a></div>
+
+  <div class="overlay hud collapsed" id="hud">
+    <div class="hud-row">
+      <span class="hud-title">~/relax</span>
+      <div class="hud-btns">
+        <button class="icon-btn" id="play-btn" type="button" aria-label="Pause"><svg aria-hidden="true"><use href="/assets/img/icons.svg#pause"/></svg></button>
+        <button class="icon-btn" id="fs-btn" type="button" aria-label="Full screen"><svg aria-hidden="true"><use href="/assets/img/icons.svg#expand"/></svg></button>
+        <button class="icon-btn" id="hud-btn" type="button" aria-label="Show settings" aria-expanded="false"><svg aria-hidden="true"><use href="/assets/img/icons.svg#sliders"/></svg></button>
+      </div>
+    </div>
+    <div class="hud-body" id="hud-body">
+      <label>Speed <input type="range" id="speed" min="0.1" max="3" step="0.1" value="0.7"><output for="speed">0.7</output></label>
+      <label>Slices <input type="range" id="slices" min="4" max="48" step="2" value="30"><output for="slices">30</output></label>
+      <label>Depth <input type="range" id="iterations" min="4" max="12" step="1" value="10"><output for="iterations">10</output></label>
+      <label>Spread <input type="range" id="scale" min="0.6" max="0.9" step="0.01" value="0.83"><output for="scale">0.83</output></label>
+      <label>Colour <input type="checkbox" id="colour" checked style="justify-self:start;accent-color:#5eead4;width:18px;height:18px"><span></span></label>
+      <div class="hint">Space to pause · F for full screen · drag to twist</div>
+    </div>
+  </div>
+
+  <script src="/assets/js/relax.js"></script>
+</body>
+</html>
