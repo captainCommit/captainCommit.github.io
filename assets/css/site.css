@@ -208,6 +208,9 @@ img { max-width: 100%; display: block; }
 }
 .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
 .hero-meta svg { width: 15px; height: 15px; }
+.hero-meta a { display: inline-flex; align-items: center; gap: 8px; color: var(--text-dim); }
+.hero-meta a:hover { color: var(--text); }
+.project { scroll-margin-top: 88px; }
 
 /* ---------- Sections ---------- */
 
@@ -293,6 +296,8 @@ section { scroll-margin-top: 72px; }
 .project h3 a { color: var(--text); }
 .project h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
 .project p { margin: 0 0 16px; color: var(--text-dim); font-size: 15px; flex: 1; }
+.project p:not(:last-of-type) { flex: none; margin-bottom: 10px; }
+.project p.finding strong { color: var(--text); }
 .project .stack { font-family: var(--mono); font-size: 12px; color: var(--text-faint); }
 .project.featured { grid-column: span 2; }
 @media (max-width: 680px) { .project.featured { grid-column: auto; } }

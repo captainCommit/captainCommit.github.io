@@ -53,6 +53,7 @@
         <div class="hero-meta">
           <span><svg aria-hidden="true"><use href="/assets/img/icons.svg#pin"/></svg>Waterloo, ON, Canada</span>
           <span><svg aria-hidden="true"><use href="/assets/img/icons.svg#code"/></svg>Shipping software since 2018</span>
+          <a href="#zipper-merge"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg>Side project: Zipper Merge, a traffic sim with RL drivers <svg aria-hidden="true"><use href="/assets/img/icons.svg#arrow"/></svg></a>
         </div>
        </div>
 
@@ -80,6 +81,7 @@
           <div class="reveal">
             <p>I'm a <strong>Lead Software Engineer</strong> at Health Futures Inc. in Waterloo, where I architect the systems hospitals use to send orders and data across provincial boundaries. Most of my work sits where <strong>distributed systems</strong> meet <strong>healthcare</strong>: message queues, event streams, FHIR resources, and the compliance rules (HIPAA, PHIPA) that come with them.</p>
             <p>I like turning a stakeholder's vision into clear requirements, finding the edge cases early, and then building something the team can maintain. I also mentor junior developers, write solution docs, and when needed act as a technical project manager to get things shipped.</p>
+            <p>Outside work I'm generally curious about driving and how cars behave on a massive scale, which is how I ended up building <a href="#zipper-merge">Zipper Merge</a>: a traffic simulation that asks when drivers should merge early and when they should zipper.</p>
             <p>Before Health Futures I worked on clinical data pipelines at Applied Research Works in California, and before that on full-stack tools at Tata Consultancy Services in Kolkata.</p>
           </div>
           <div class="stats reveal">
@@ -203,17 +205,18 @@
       <div class="container">
         <div class="section-head reveal"><span class="num">04</span><h2>Side projects</h2></div>
         <div class="projects">
-          <article class="project featured reveal">
+          <article class="project featured reveal" id="zipper-merge">
+            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
+            <h3><a href="https://github.com/captainCommit/zipper-merge-sim" target="_blank" rel="noopener">Zipper Merge</a></h3>
+            <p>A traffic simulation of a lane closure that asks when drivers merge early and when they zipper. Each car decides for itself: scripted habits, a rule-follower-to-opportunist temperament dial, or a driver trained with reinforcement learning to minimise its own delay.</p>
+            <p class="finding"><strong>Finding:</strong> in heavy traffic, a road of rule-followers gets the most cars through. Make a quarter of the drivers opportunists and about 130 fewer cars an hour get through, and rule-followers wait almost a minute longer, while each opportunist jumps about 17 places. Each driver gains by pushing in, and the road as a whole loses: a social dilemma.</p>
+            <div class="stack">Python · Pygame · Gymnasium · Stable-Baselines3 · PyTorch</div>
+          </article>
+          <article class="project reveal">
             <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
             <h3><a href="https://github.com/captainCommit/task-manager" target="_blank" rel="noopener">Task Manager</a></h3>
             <p>A full-stack task management app with real-time notifications over WebSockets. Secure authentication with JWT, refresh tokens and CSRF protection. Teams can set it up with about 15 minutes of configuration.</p>
             <div class="stack">Vue.js · Node.js · Express · MongoDB · Passport · Socket.IO</div>
-          </article>
-          <article class="project reveal">
-            <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
-            <h3><a href="https://github.com/captainCommit/zipper-merge-sim" target="_blank" rel="noopener">Zipper Merge</a></h3>
-            <p>A traffic simulation of a lane closure that asks when drivers merge early and when they zipper. Each car decides for itself: scripted habits, a rule-follower-to-opportunist temperament dial, or a driver trained with reinforcement learning to minimise its own delay.</p>
-            <div class="stack">Python · Pygame · Gymnasium · Stable-Baselines3 · PyTorch</div>
           </article>
           <article class="project reveal">
             <div class="project-top"><svg aria-hidden="true"><use href="/assets/img/icons.svg#folder"/></svg><svg class="ext" aria-hidden="true"><use href="/assets/img/icons.svg#ext"/></svg></div>
